@@ -4,42 +4,29 @@ Static website for **Praanvi Photography** — wedding, event & portrait photogr
 
 Free to host forever on GitHub Pages. No build step, no monthly fee.
 
-## Live URL (after you publish)
+## Live URL
 
-```
-https://praanviphotgraphy.github.io/praanvi-photography/
-```
+https://praanvi-photgraphy.github.io/praanvi-photgraphy/
 
-## How to publish on GitHub Pages (takes ~2 minutes)
+## How to edit
 
-1. Sign in to https://github.com/Praanviphotgraphy
-2. **+** (top right) → **New repository**
-   - Repository name: `praanvi-photography`
-   - Visibility: **Public**
-   - Click **Create repository**
-3. On the new repo page, click **uploading an existing file**
-4. Drag in these files from this folder:
-   - `index.html`
-   - `style.css`
-   - `.nojekyll`  ← important, upload this too
-5. Click **Commit changes**
-6. Go to **Settings → Pages**
-7. Under "Build and deployment": Source = **Deploy from a branch**, Branch = **main**, folder = **/ (root)**
-8. Click **Save**. Wait 1–2 minutes.
-9. Your site is live at:
-   **`https://praanviphotgraphy.github.io/praanvi-photography/`**
+1. Edit files in the local clone at `C:\Users\Manohar\Desktop\praanvi-photography`
+2. `git add -A && git commit -m "..." && git push origin main` — site auto-publishes in ~1 minute
+3. Verify with `curl` the live URL
 
-## How to edit the site yourself
+## Logo
 
-1. Open your repo on GitHub → click `index.html`
-2. Click the pencil ✏️ icon at the top-right of the file
-3. Change the text → click **Commit changes**
-4. Your site updates automatically in ~1 minute.
+- Circular red camera mark (from `assets/logo.png`) — fits perfectly in a circle
+- `favicon.ico` (repo root, 16/32/48px) and `assets/favicon-32.png` — derived from the circular mark
+- `assets/icon.png` — 512×512 square version for fallback
 
-**Easier:** Tell Claude what to change (e.g. "update this price", "add this photo") — Claude edits the files here, then you re-upload.
+## Styling
 
-## Replace gallery photos with your real client photos
+- Font: **Great Vibes** (serif, elegant script) for logo text
+- Secondary text: **Inter** (sans-serif, clean)
+- Colors: dark primary (`--primary`) for text, gold accent (`--gold`) for highlights
+- Logo sizing: 48×48px circle with 56×56px circular frame in footer
 
-1. Put your photos in the repo (drag JPGs in, e.g. `photo1.jpg`)
-2. In `index.html`, find the Gallery section and change the `src="..."` to your file names.
-3. Commit. Done.
+## Auto-publish
+
+GitHub Actions (`.github/workflows/pages.yml`) deploys to GitHub Pages on every push to `main`. No manual uploads needed — just edit, commit, push.
