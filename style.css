@@ -20,10 +20,11 @@ h1,h2,h3{ font-family:'Cinzel',serif; color:var(--primary); }
 /* --- Navbar --- */
 .navbar{ background:#fff; border-bottom:1px solid var(--line); position:sticky; top:0; z-index:100; backdrop-filter:blur(10px); background:rgba(255,255,255,.96); }
 .nav-row{ display:flex; align-items:center; justify-content:space-between; padding:16px 24px; }
-.logo{ display:flex; align-items:center; gap:14px; }
-.logo-img{ width:48px; height:48px; border-radius:50%; object-fit:cover; border:none; }
+.logo{ display:flex; align-items:center; gap:0; }
+.logo-img{ width:auto; height:54px; border-radius:0; object-fit:contain; border:none; }
 .logo-text{ font-family:'Great Vibes',serif; font-size:2.2rem; font-weight:400; letter-spacing:.02em; color:var(--secondary); }
-.accent-text{ color:var(--gold,#c5a253); }
+.accent-text{ display:none; }
+.nav-text{ font-family:'Great Vibes',serif; font-size:2.2rem; font-weight:400; letter-spacing:.02em; color:var(--secondary); }
 .nav-links{ list-style:none; display:flex; gap:34px; }
 .nav-links a{ font-size:.94rem; font-weight:500; color:#374151; letter-spacing:.03em; }
 .nav-links a:hover{ color:var(--accent,#c5a253); }
@@ -125,7 +126,7 @@ section{ padding:96px 0; }
 /* --- Footer --- */
 .footer{ background:#0b1220; color:#9ca3af; padding:60px 0 32px; text-align:center; }
 .footer-content{ display:flex; flex-direction:column; align-items:center; gap:14px; }
-.footer-logo{ width:56px; height:56px; border-radius:50%; object-fit:cover; border:none; }
+.footer-logo{ width:auto; height:72px; border-radius:0; object-fit:contain; border:none; }
 .footer-tagline{ color:#d1d5db; font-size:.95rem; max-width:480px; }
 .footer-links{ display:flex; gap:26px; margin-top:14px; }
 .footer-links a{ color:#9ca3af; font-size:.9rem; font-weight:500; }
