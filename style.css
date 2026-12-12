@@ -1,0 +1,102 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+:root { --primary:#1a1a2e; --accent:#ff6b6b; --whatsApp:#25D366; --text:#333; --muted:#555; --bg:#fff; --gray:#f7f7fb; }
+html { scroll-behavior: smooth; }
+body { font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: var(--text); background: var(--bg); }
+.container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+.narrow { max-width: 700px; }
+a { color: inherit; text-decoration: none; }
+
+/* Header */
+.site-header { background: var(--primary); color: #fff; position: sticky; top: 0; z-index: 50; }
+.nav-row { display: flex; align-items: center; justify-content: space-between; padding: 14px 20px; flex-wrap: wrap; gap: 12px; }
+.logo { font-size: 1.35rem; font-weight: 700; color: #fff; text-decoration: none; }
+.logo span { color: var(--accent); }
+.nav-row nav a { color: rgba(255,255,255,0.9); margin-left: 24px; font-size: 0.95rem; transition: opacity .2s; }
+.nav-row nav a:hover { opacity: 1; }
+.nav-cta { background: var(--whatsApp); color: #fff; padding: 8px 16px; border-radius: 30px; font-size: 0.9rem; font-weight: 600; margin-left: 10px; transition: opacity .2s; }
+.nav-cta:hover { opacity: .9; }
+
+/* Hero */
+.hero { background: linear-gradient(160deg, #1a1a2e 0%, #24243e 100%); color: #fff; padding: 60px 0 70px; }
+.hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+.hero-copy .eyebrow { font-size: .9rem; text-transform: uppercase; letter-spacing: 1px; color: var(--accent); margin-bottom: 12px; }
+.hero-copy h1 { font-size: 2.6rem; line-height: 1.15; margin-bottom: 16px; }
+.subheadline { font-size: 1.15rem; margin-bottom: 22px; color: rgba(255,255,255,.9); max-width: 560px; }
+.hero-actions { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 16px; }
+.hero-proof { font-size: .9rem; opacity: .85; }
+.hero-photo img { width: 100%; border-radius: 16px; box-shadow: 0 20px 40px rgba(0,0,0,.35); }
+
+/* Buttons */
+.btn { display: inline-block; padding: 12px 22px; border-radius: 6px; font-size: .95rem; font-weight: 600; transition: opacity .2s, transform .1s; text-decoration: none; }
+.btn:active { transform: scale(.98); }
+.btn-primary { background: var(--accent); color: #fff; border: none; }
+.btn-outline { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,.7); }
+.btn-outline.light { background: #fff; color: var(--primary); border-color: #fff; }
+.btn-primary:hover { opacity: .9; }
+.btn-outline:hover { opacity: .9; }
+
+/* Intro / sections */
+.intro { padding: 50px 0; text-align: center; }
+.intro h2 { font-size: 1.6rem; margin-bottom: 14px; color: var(--primary); }
+.intro p { max-width: 700px; margin: 0 auto; color: var(--muted); }
+
+section { padding: 56px 0; }
+h2 { font-size: 1.7rem; margin-bottom: 10px; color: var(--primary); text-align: center; }
+.section-sub { text-align: center; color: var(--muted); margin-bottom: 32px; max-width: 640px; margin-left: auto; margin-right: auto; }
+
+/* Cards */
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; }
+.card { border: 1px solid #e8e8ea; border-radius: 12px; padding: 24px; background: #fff; transition: transform .2s, box-shadow .2s; }
+.card:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(0,0,0,.06); }
+.card h3 { font-size: 1.2rem; margin-bottom: 10px; color: var(--primary); }
+.card p { font-size: .95rem; color: var(--muted); margin-bottom: 18px; }
+.card-link { color: var(--accent); font-weight: 700; font-size: .9rem; }
+blockquote { font-size: 1.05rem; font-style: italic; color: var(--text); }
+cite { display: block; margin-top: 8px; font-weight: 700; color: var(--muted); font-style: normal; font-size: .9rem; }
+
+/* Gallery */
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-bottom: 16px; }
+.gallery-grid img { width: 100%; height: 220px; object-fit: cover; border-radius: 10px; display: block; background: #eee; }
+.gallery-note { font-size: .85rem; color: var(--muted); text-align: center; }
+
+/* How it works */
+.how { background: var(--gray); }
+.steps { display: flex; gap: 30px; justify-content: center; flex-wrap: wrap; margin-top: 24px; }
+.steps li { list-style: none; max-width: 260px; text-align: center; }
+.steps li strong { font-size: 1.1rem; color: var(--primary); }
+.steps li span { display: block; margin-top: 6px; font-size: .9rem; color: var(--muted); }
+
+/* FAQ */
+details { border: 1px solid #e8e8ea; border-radius: 8px; padding: 16px 20px; margin-bottom: 12px; background: #fff; cursor: pointer; }
+summary { font-weight: 700; color: var(--primary); list-style: none; outline: none; }
+details p { margin-top: 10px; color: var(--muted); font-size: .95rem; }
+
+/* Contact */
+.contact h2, .contact p { text-align: center; }
+.contact .hero-actions { justify-content: center; }
+.address { margin-top: 14px; font-size: .95rem; color: var(--muted); }
+.map-link { color: var(--accent); font-weight: 600; }
+
+/* Footer */
+footer { background: var(--primary); color: #ccc; padding: 40px 0 24px; text-align: center; }
+.footer-row { gap: 12px; }
+.footer-row strong { color: #fff; }
+
+/* Mobile sticky */
+.sticky-mobile { position: fixed; bottom: 0; left: 0; right: 0; background: #fff; border-top: 1px solid #e8e8ea; display: flex; justify-content: center; gap: 0; z-index: 100; }
+.sticky-mobile a { flex: 1; padding: 14px 4px; text-align: center; font-size: .75rem; color: var(--text); text-decoration: none; border-right: 1px solid #e8e8ea; }
+.sticky-mobile a.wa { border-right: none; color: var(--whatsApp); font-weight: 700; }
+
+/* Floating WhatsApp (desktop) */
+.float-wa { position: fixed; bottom: 24px; right: 24px; background: var(--whatsApp); color: #fff; padding: 14px 16px; border-radius: 50px; z-index: 60; font-size: .9rem; box-shadow: 0 6px 18px rgba(37,211,102,.35); }
+.float-wa:hover { opacity: .92; }
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-grid { grid-template-columns: 1fr; gap: 28px; }
+  .hero-copy h1 { font-size: 2rem; }
+  .nav-row nav { display: none; }
+  .site-header .container { justify-content: center; }
+  .sticky-mobile { display: flex; }
+  .float-wa { bottom: 72px; }
+}
