@@ -6,9 +6,7 @@ Free to host forever on GitHub Pages. No build step, no monthly fee.
 
 ## Live URL (after you publish)
 
-```
 https://praanviphotgraphy.github.io/praanvi-photography/
-```
 
 ## How to publish on GitHub Pages (takes ~2 minutes)
 
@@ -43,9 +41,3 @@ https://praanviphotgraphy.github.io/praanvi-photography/
 1. Put your photos in the repo (drag JPGs in, e.g. `photo1.jpg`)
 2. In `index.html`, find the Gallery section and change the `src="..."` to your file names.
 3. Commit. Done.
-
-## Contact details on the site
-
-- Phone / WhatsApp: 9059889054
-- Address: 127/3, Sai Balaji Nagar, 3rd Street, Himagiri Nagar Road, Gandhamguda, Hyderabad, Telangana 500091
-- Hours: Monday–Sunday, 10:00 AM – 9:00 PM
