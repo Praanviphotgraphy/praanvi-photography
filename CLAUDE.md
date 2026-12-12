@@ -16,10 +16,10 @@ A GitHub Actions workflow (`.github/workflows/pages.yml`) deploys to GitHub Page
 
 ## Logo
 
-- `assets/logo.png` — transparent landscape wordmark (red camera + text), used in navbar + footer.
-- `favicon.ico` (repo root) and `assets/icon.png` (512×512 square, white bg) — derived from the logo.
-- To regenerate after a logo change: save the new image as `assets/logo-transparent.png` (white background removed) and run `node tools/process-logo.js` (zero-dependency; trims borders, writes `logo.png`, `icon.png`, `favicon.ico`), OR use Python/PIL at `C:\Python310\python.exe` (white→transparent, trim, resize to 900px wide, build icon + ico). Then commit + push.
-- The navbar keeps a text span "Praanvi Photography" beside the image; dropping it is a one-line removal in `index.html` if the user wants the image alone.
+- `assets/logo.png` — transparent **circular** mark (red camera icon on white, trimmed to a perfect circle), rendered in an `img` with `border-radius:50%` and fixed `width:height` in `.logo-img` / `.footer-logo`. Fits cleanly into a circle on the site.
+- `favicon.ico` (repo root, 16/32/48) and `assets/favicon-32.png` — derived from the circular mark.
+- `assets/icon.png` — older 512×512 square version, retained as fallback.
+- To regenerate after a logo change: save the source mark as `assets/logo-mark-source.png`, then run Python/PIL at `C:\Python310\python.exe`: trim transparency, center on a square canvas, apply a perfect circular ellipse mask, save as `assets/logo.png`, then build `favicon.ico` (16/32/48) and commit + push. Navbar text span beside the image can be dropped with a one-line `index.html` edit if wanted.
 
 ## Files
 
