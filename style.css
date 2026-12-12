@@ -19,9 +19,9 @@ h1,h2,h3{ font-family:'Cinzel',serif; color:var(--primary); }
 
 /* --- Navbar --- */
 .navbar{ background:#fff; border-bottom:1px solid var(--line); position:sticky; top:0; z-index:100; backdrop-filter:blur(10px); background:rgba(255,255,255,.96); }
-.nav-row{ display:flex; align-items:center; justify-content:space-between; padding:16px 24px; }
-.logo{ display:flex; align-items:center; gap:0; }
-.logo-img{ width:auto; height:54px; border-radius:0; object-fit:contain; border:none; }
+.nav-row{ display:flex; align-items:center; justify-content:space-between; padding:16px 24px; position:relative; }
+.logo{ display:block; position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); line-height:0; }
+.logo-img{ width:auto; height:68px; border-radius:0; object-fit:contain; border:none; }
 .logo-text{ font-family:'Great Vibes',serif; font-size:2.2rem; font-weight:400; letter-spacing:.02em; color:var(--secondary); }
 .accent-text{ display:none; }
 .nav-text{ font-family:'Great Vibes',serif; font-size:2.2rem; font-weight:400; letter-spacing:.02em; color:var(--secondary); }
