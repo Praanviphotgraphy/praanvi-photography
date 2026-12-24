@@ -694,6 +694,14 @@ document.addEventListener('DOMContentLoaded', function() {
   </div>
 </section>
 
+<section id="live-gallery" class="live-gallery">
+ <div class="container">
+  <div class="section-header"><h2 class="section-title">Latest Studio Galleries</h2><p class="section-sub">Browse recently published photographs from Praanvi Photography.</p></div>
+  <div id="managedGalleryFilters" class="gallery-filter-tabs" aria-label="Gallery categories"></div>
+  <div id="managedGalleryGrid" class="managed-gallery-grid" aria-live="polite"></div>
+  <p id="managedGalleryEmpty" class="managed-gallery-empty" hidden>New photographs are coming soon. Please visit again.</p>
+ </div>
+</section>
 <!-- Official Studio Flyers & Catalogs Section -->
 <section id="flyers" class="container" style="padding-top:40px;">
   <div class="flyer-showcase">
@@ -967,5 +975,14 @@ document.getElementById('leadForm')?.addEventListener('submit', function() {
 });
 </script>
 
+<script>
+(function(){
+const filters=document.getElementById("managedGalleryFilters"),grid=document.getElementById("managedGalleryGrid"),empty=document.getElementById("managedGalleryEmpty");
+if(!filters||!grid||!empty)return;let images=[],active="all";
+function makeButton(label,slug){const b=document.createElement("button");b.type="button";b.className="tab-btn"+(slug===active?" active":"");b.textContent=label;b.dataset.category=slug;b.addEventListener("click",()=>{active=slug;filters.querySelectorAll("button").forEach(x=>x.classList.toggle("active",x.dataset.category===active));render()});return b}
+function render(){grid.replaceChildren();const shown=images.filter(x=>active==="all"||x.category_slug===active);empty.hidden=shown.length>0;shown.forEach(x=>{const card=document.createElement("article");card.className="managed-gallery-card";const photo=document.createElement("img");photo.src=x.url;photo.alt=x.alt_text||x.title||"Praanvi Photography";photo.loading="lazy";photo.addEventListener("click",()=>{if(typeof window.openLightbox==="function")window.openLightbox(x.url)});const caption=document.createElement("div");caption.className="managed-gallery-caption";const heading=document.createElement("h3");heading.textContent=x.title||x.category_name||"Praanvi Photography";const description=document.createElement("p");description.textContent=x.description||x.category_name||"";caption.append(heading,description);card.append(photo,caption);grid.append(card)})}
+fetch("/api/gallery").then(r=>{if(!r.ok)throw Error("Gallery service is not configured.");return r.json()}).then(data=>{images=Array.isArray(data.images)?data.images:[];filters.replaceChildren(makeButton("All Photos","all"));(data.categories||[]).forEach(c=>filters.append(makeButton(c.name,c.slug)));images.filter(x=>x.is_cover).forEach(x=>document.querySelectorAll("article.service-card[data-service]").forEach(card=>{if(card.dataset.service===x.category_slug){const image=card.querySelector("img");if(image){image.src=x.url;image.alt=x.alt_text||x.title||x.category_name}}}));render()}).catch(()=>{empty.hidden=false;empty.textContent="The online gallery manager will appear here after Cloudflare setup. Existing portfolio photos remain available above."});
+})();
+</script>
 </body>
 </html>
