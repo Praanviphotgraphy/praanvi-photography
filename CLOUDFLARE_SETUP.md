@@ -1,87 +1,64 @@
 # Praanvi Photography — Cloudflare Pages setup
 
-**Production branch: `main`.** The repository's `master` branch is kept at the same commit as `main`. The GitHub Pages workflow remains available during the Cloudflare cutover.
+**Production branch: `main`.** Keep `master` synchronized with `main`. GitHub Pages remains available during the cutover.
 
-## Included in this repository
+## Included
+- Existing full photography website, services, flyers, booking form and portfolio.
+- `/admin/`: gallery manager protected by Cloudflare Access email One-time PIN.
+- Pages Functions: public gallery API, authenticated admin API, and published-only public media delivery.
+- D1 schema and starter categories in `migrations/0001_gallery.sql`.
 
-- Existing full static photography website, service cards, flyers, booking form and existing portfolio.
-- `/admin/`: an admin photo manager, protected by Cloudflare Access email One-time PIN.
-- `/functions/api/[[path]].js`: public gallery read API and authenticated admin CRUD/upload API.
-- `/functions/media/[[path]].js`: delivery of uploaded images from the private R2 bucket.
-- `/migrations/0001_gallery.sql`: D1 schema and starter categories.
-
-## A. Connect this GitHub repository to Cloudflare Pages
-
-1. Sign in to Cloudflare and open **Workers & Pages → Create application → Pages → Connect to Git**.
+## 1. Connect GitHub to Cloudflare Pages
+1. In Cloudflare, open Workers & Pages → Create application → Pages → Connect to Git.
 2. Authorize the Cloudflare Workers & Pages GitHub App for `Praanviphotgraphy/praanvi-photography`.
-3. Select this repository.
-4. Set **Production branch** to `main`.
-5. This is a plain HTML site: leave the build command blank (or use `exit 0`) and set the build output directory to `.`.
-6. Save and deploy. Cloudflare will provide a `*.pages.dev` hostname.
+3. Select the repository and set **Production branch** to `main`.
+4. This is a plain HTML site. Leave the build command blank (or `exit 0`) and set the output directory to `.`.
+5. Deploy and note the `*.pages.dev` hostname.
 
-Official guide: https://developers.cloudflare.com/pages/get-started/git-integration/
+Guide: https://developers.cloudflare.com/pages/get-started/git-integration/
 
-## B. Create the data resources
+## 2. Create D1 and R2
+- Create D1 database `praanvi-gallery` and execute `migrations/0001_gallery.sql` in its SQL Console.
+- Create R2 bucket `praanvi-gallery-media`. Keep it private.
 
-### D1
-
-1. In **Workers & Pages → D1 SQL Database**, create `praanvi-gallery`.
-2. Open its SQL Console and execute all of `migrations/0001_gallery.sql`.
-
-### R2
-
-1. In **R2 Object Storage**, create `praanvi-gallery-media`.
-2. Keep this bucket private. The site serves approved gallery images through its Pages Function at `/media/*`.
-
-## C. Bind D1 and R2 to Pages
-
-Open the Pages project → **Settings → Functions → Bindings** and add for Production:
-
-| Binding | Variable | Resource |
+## 3. Add Pages bindings
+In Pages project → Settings → Functions → Bindings, add Production bindings:
+| Type | Binding name | Resource |
 |---|---|---|
-| D1 database | `DB` | `praanvi-gallery` |
-| R2 bucket | `MEDIA` | `praanvi-gallery-media` |
+| D1 | `DB` | `praanvi-gallery` |
+| R2 | `MEDIA` | `praanvi-gallery-media` |
 
-Save and redeploy after setting bindings.
+Save and redeploy after adding bindings.
 
-## D. Configure email OTP using Cloudflare Access
+## 4. Enable email OTP with Cloudflare Access
+1. In Zero Trust → Settings → Authentication → Login methods, enable **One-time PIN**.
+2. Create a Self-hosted application for the Pages hostname covering `/admin*`.
+3. Create a second Self-hosted application for `/api/admin/*`. Protect the APIs, not only the dashboard.
+4. For each application, create an Allow policy with Include → Emails and specify only the admin email address(es).
+5. Add Require → Login method → One-time PIN. Never use an Everyone rule.
+6. Copy each application's **Application Audience (AUD) Tag**.
 
-1. Open **Zero Trust → Settings → Authentication → Login methods** and enable **One-time PIN**.
-2. Create a **Self-hosted** Access application for the Pages hostname covering `/admin*`.
-3. Create another Self-hosted Access application for the same hostname covering `/api/admin/*`. Protecting the API is mandatory; do not only protect the dashboard page.
-4. For both applications, create an **Allow** policy with **Include → Emails** and enter only your administrator email address(es).
-5. Add **Require → Login methods → One-time PIN**. Do not use **Include → Everyone** or **Include → Login methods** alone.
-6. Copy the **Application Audience (AUD) Tag** for both applications.
+Guide: https://developers.cloudflare.com/cloudflare-one/integrations/identity-providers/one-time-pin/
 
-Cloudflare's OTP codes are single-use and expire after 10 minutes. See: https://developers.cloudflare.com/cloudflare-one/integrations/identity-providers/one-time-pin/
-
-## E. Configure Pages variables
-
-In Pages project → **Settings → Variables and Secrets**, add:
-
-| Variable | Value |
+## 5. Set Pages variables/secrets
+Add these to Production under Pages project → Settings → Variables and Secrets:
+| Name | Value |
 |---|---|
-| `ACCESS_TEAM_DOMAIN` | Team domain only, e.g. `your-team.cloudflareaccess.com` |
+| `ACCESS_TEAM_DOMAIN` | Team domain, e.g. `your-team.cloudflareaccess.com` |
 | `CF_ACCESS_AUD` | Both AUD tags, comma-separated |
-| `ADMIN_EMAILS` | Exact allowed admin email(s), comma-separated and lowercase |
+| `ADMIN_EMAILS` | Exact allowed administrator email(s), comma-separated lowercase |
 
-Use encrypted secrets for these values. The email list must exactly match Cloudflare Access Allow policies.
+Use encrypted secrets. Emails must match the Access Allow rules.
 
-## F. Test securely before moving the public domain
+## 6. Test
+1. Visit `https://YOUR-PROJECT.pages.dev/admin/` in a private browser.
+2. Verify email OTP login and test that an unapproved email is blocked.
+3. Upload a small test JPG/WebP, publish, then confirm it appears in Latest Studio Galleries.
+4. Unpublish it and confirm its public `/media/*` URL returns 404. Admin previews remain behind the protected API.
+5. Test edits and deletion before connecting your custom domain.
 
-1. Open `https://YOUR-PROJECT.pages.dev/admin/` in a private browser.
-2. Confirm Cloudflare Access asks for an email and sends a one-time PIN.
-3. Confirm an unapproved email cannot enter.
-4. Upload one small JPG/WebP, publish it, and confirm it appears in **Latest Studio Galleries** on the Pages site.
-5. Set an image as a service-card cover and check the matching service card.
-6. Test editing, unpublishing and deleting.
-7. If the D1/R2 resources are not yet configured, the current static portfolio stays visible; the new managed gallery will show a connection message.
-
-## Important notes
-
-- The existing GitHub Pages deployment remains in place until the Cloudflare Pages site has been configured and tested. Cloudflare's `*.pages.dev` URL is a different hostname from `praanviphotgraphy.github.io`.
-- To keep a branded address during the cutover, connect a custom domain you own to Cloudflare Pages. A `github.io` hostname cannot be transferred to Cloudflare.
-- Uploads support JPG, PNG and WebP, maximum 15 MB each, up to 30 per batch.
-- Only published photos are returned by the public gallery API. Unpublished photos remain private in the database; R2 object keys are random UUIDs and the media route only serves objects under `gallery/`.
-- The backend verifies Cloudflare Access JWT signature, issuer, expiry, audience and email on every admin API request. Keep the Access application and API protection enabled.
-- Free usage is quota-limited; monitor account usage before uploading large collections.
+## Important
+- GitHub Pages and Cloudflare Pages are different hostnames. The current `github.io` hostname is not moved by connecting Cloudflare Pages; attach a custom domain you own for the Cloudflare-hosted production site.
+- Uploads: JPG/PNG/WebP, max 15 MB each, up to 30 per batch.
+- Public media URLs are served only when the matching D1 row is published. Admin image previews use a protected API route.
+- Monitor Cloudflare free-tier quotas and usage.
