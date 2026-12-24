@@ -3,42 +3,70 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Praanvi Photography | Wedding & Event Photographer Gandhamguda Hyderabad</title>
-<meta name="description" content="Praanvi Photography - 5.0★ rated wedding, event & portrait photography, premium albums, frames & printing in Gandhamguda, Hyderabad. Natural, elegant photos captured with patience. Call/WhatsApp 9059889054.">
-<meta property="og:title" content="Praanvi Photography - Beautiful, Natural Photos Captured with Patience">
-<meta property="og:description" content="Wedding, event & portrait photography + premium albums, frames, printing & event management in Gandhamguda, Hyderabad. 5.0★ rated.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://lh3.googleusercontent.com/mMz6meI-y0QmrtKjGdezlKNh50BoMKHdDXxTMLsaApVrjBL4DMHGjaeAV4RgM71DCd0vtMIl1P27ncBP">
-<link rel="canonical" href="https://praanviphotgraphy.github.io/praanvi-photography/">
-<link rel="icon" href="favicon.ico">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
-<meta property="og:title" content="Praanvi Photography | Wedding & Event Photographer Gandhamguda Hyderabad">
-<meta property="og:description" content="Praanvi Photography - 5.0★ rated wedding, event & portrait photography, premium albums, frames & printing in Gandhamguda, Hyderabad. Natural, elegant photos captured with patience. Call/WhatsApp 9059889054.">
+<title>Praanvi Photography | Wedding, Maternity, Baby & Event Photographer in Bandlaguda Jagir & Gandhamguda, Hyderabad</title>
+<meta name="description" content="5.0★ rated photography studio in Bandlaguda Jagir / Gandhamguda, Hyderabad. Weddings, Pre-Wedding, Maternity, Newborn, Family Portraits, Events, HD Prints, Custom Photo Frames & Albums. Call/WhatsApp 9059889054.">
+<meta property="og:title" content="Praanvi Photography | Capturing Your Beautiful Stories">
+<meta property="og:description" content="5.0★ rated wedding, maternity, baby & event photography with premium albums, frames & HD printing in Bandlaguda Jagir, Hyderabad.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://praanviphotgraphy.github.io/praanvi-photography/">
-<meta property="og:image" content="https://praanviphotgraphy.github.io/praanvi-photography/assets/praanvi-rectangular-logo.svg">
-<meta property="og:image:width" content="2000">
-<meta property="og:image:height" content="965">
+<meta property="og:image" content="assets/flyer_1.webp">
 <meta property="og:site_name" content="Praanvi Photography">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Praanvi Photography | Wedding & Event Photographer Gandhamguda Hyderabad">
-<meta name="twitter:description" content="5.0★ rated wedding, event & portrait photography, premium albums, frames & printing in Gandhamguda, Hyderabad.">
-<meta name="twitter:image" content="https://praanviphotgraphy.github.io/praanvi-photography/assets/praanvi-rectangular-logo.svg">
+<meta name="twitter:title" content="Praanvi Photography | Bandlaguda Jagir, Hyderabad">
+<meta name="twitter:description" content="Weddings, Pre-Wedding, Maternity, Newborn, Events, Photo Frames & Albums in Hyderabad.">
+<meta name="twitter:image" content="assets/flyer_1.webp">
+<link rel="canonical" href="https://praanviphotgraphy.github.io/praanvi-photography/">
+<link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=7">
+
+<!-- Google Analytics 4 - Business Automation for lead tracking -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-71WX4VHNSB"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-71WX4VHNSB');
+
+// Track all WhatsApp booking conversions
+document.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('a[href*="wa.me"]').forEach(function(link) {
+    link.addEventListener('click', function(e) {
+      var href = this.getAttribute('href');
+      var label = 'whatsapp_booking';
+      if (href.includes('wedding')) label = 'wedding_booking';
+      else if (href.includes('maternity')) label = 'maternity_booking';
+      else if (href.includes('baby') || href.includes('newborn')) label = 'baby_booking';
+      else if (href.includes('pre-wedding')) label = 'prewedding_booking';
+      else if (href.includes('album')) label = 'album_booking';
+      else if (href.includes('print') || href.includes('frame')) label = 'print_booking';
+      else if (href.includes('event')) label = 'event_booking';
+
+      gtag('event', 'conversion', {
+        'event_category': 'conversion',
+        'event_label': label,
+        'value': 1
+      });
+    });
+  });
+});
+</script>
+
+<!-- Schema.org structured data for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "Praanvi Photography",
-  "image": "https://praanviphotgraphy.github.io/praanvi-photography/assets/praanvi-rectangular-logo.svg",
+  "image": "assets/logo.png",
   "url": "https://praanviphotgraphy.github.io/praanvi-photography/",
-  "description": "Praanvi Photography - 5.0★ rated wedding, event & portrait photography, premium albums, frames & printing in Gandhamguda, Hyderabad. Natural, elegant photos captured with patience. Call/WhatsApp 9059889054.",
-  "telephone": "+919059889054",
+  "description": "5.0★ rated studio in Bandlaguda Jagir / Gandhamguda, Hyderabad. Weddings, Maternity, Newborn, Pre-wedding, Family portraits, Event coverage, HD Photo Printing, Wall Frames, Custom Albums & Personalized Gifts.",
+  "telephone": "+91-9059889054",
   "priceRange": "₹₹",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "127/3, Sai Balaji Nagar, 3rd Street, Himagiri Nagar Road, Gandhamguda",
+    "streetAddress": "127/3, Sai Balaji Nagar, 3rd Street, Himagiri Nagar Road, Gandhamguda, Bandlaguda Jagir",
     "addressLocality": "Hyderabad",
     "addressRegion": "Telangana",
     "postalCode": "500091",
@@ -51,10 +79,7 @@
     "closes": "21:00"
   },
   "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "3" },
-  "hasMap": "https://www.google.com/maps/search/?api=1&query=Praanvi+Photography+Gandhamguda+Hyderabad",
-  "sameAs": [
-    "https://www.google.com/maps/search/?api=1&query=Praanvi+Photography+Gandhamguda+Hyderabad"
-  ]
+  "hasMap": "https://maps.google.com/maps?q=127%2F3%2CSai+Balaji+Nagar%2C+3rd+Street%2CHimagiri+Nagar+Road%2CGandhamguda%2CHyderabad%2CTelangana+500091"
 }
 </script>
 </head>
@@ -63,15 +88,17 @@
 <nav class="navbar">
   <div class="container nav-row">
     <a class="logo" href="#home">
-      <img class="logo-img" src="assets/praanvi-rectangular-logo.svg" alt="Praanvi Photography logo">
+      <img class="logo-img" src="assets/praanvi-rectangular-logo.webp" alt="Praanvi Photography">
     </a>
     <ul class="nav-links">
       <li><a href="#services">Services</a></li>
-      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#event-galleries">Event Photos</a></li>
+      <li><a href="#flyers">Flyers</a></li>
+      <li><a href="#booking">Book Now</a></li>
       <li><a href="#reviews">Reviews</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
-    <a class="nav-cta" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20to%20book%20for%20my%20event." target="_blank" rel="noopener">WhatsApp</a>
+    <a class="nav-cta" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20to%20enquire%20about%20your%20services." target="_blank" rel="noopener">WhatsApp</a>
     <button class="nav-toggle" aria-label="Menu">
       <span></span><span></span><span></span>
     </button>
@@ -81,157 +108,790 @@
 <section id="home" class="hero">
   <div class="hero-bg"></div>
   <div class="container hero-content">
-    <span class="badge">★★★★★ 5.0 on Google &nbsp;•&nbsp; Open 7 Days</span>
-    <div class="script">Your moments, beautifully captured</div>
-    <h1>Wedding & Event Photographer<br>in Gandhamguda, Hyderabad</h1>
-    <p>From intimate family portraits to grand weddings, we turn your fleeting moments into timeless memories — crisp albums, frames & HD prints, all crafted under one roof.</p>
+    <span class="badge">★★★★★ 5.0 on Google &nbsp;•&nbsp; Bandlaguda Jagir, Hyderabad</span>
+    <h1>Moments That Last Forever</h1>
+    <p>Capturing your beautiful stories with natural, cinematic emotion. Complete coverage for weddings, maternity, baby milestones, events, plus high-quality photo frames &amp; albums under one roof.</p>
     <div class="hero-actions">
-      <a class="btn btn-primary" href="https://wa.me/919059889054?text=Hi%2C%20I%20want%20to%20book%20for%20my%20event." target="_blank" rel="noopener">WhatsApp for Booking</a>
-      <a class="btn btn-secondary" href="tel:+919059889054">Call 9059889054</a>
+      <a class="btn btn-primary" href="#booking" onclick="gtag('event', 'hero_booking_click', {'event_category': 'engagement', 'event_label': 'Book Now'});">Book a Session</a>
+      <a class="btn btn-secondary" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20would%20like%20to%20check%20availability%20for%20an%20event." target="_blank" rel="noopener">WhatsApp 9059889054</a>
+      <a class="btn btn-outline" href="tel:+919059889054">Call Studio</a>
     </div>
     <ul class="trust-points">
-      <li>✓ Natural, cinematic editing</li>
-      <li>✓ Patient with kids &amp; elders</li>
-      <li>✓ 10 AM – 9 PM, Open all 7 days</li>
+      <li>✓ Real People, Real Emotions, Timeless Memories</li>
+      <li>✓ Patient with Kids &amp; Elders</li>
+      <li>✓ Open 7 Days: 10:00 AM – 9:00 PM</li>
     </ul>
   </div>
 </section>
 
+<!-- Stats Bar -->
 <section id="stats" class="stats">
   <div class="container">
     <div class="stat-row">
       <div class="stat"><span class="stat-num">5.0★</span><span class="stat-label">Google Rating</span></div>
-      <div class="stat"><span class="stat-num">3+</span><span class="stat-label">Verified Reviews</span></div>
-      <div class="stat"><span class="stat-num">4-in-1</span><span class="stat-label">Photo • Album • Frame • Event</span></div>
-      <div class="stat"><span class="stat-num">Hyderabad</span><span class="stat-label">Gandhamguda Local Studio</span></div>
+      <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Customer Satisfaction</span></div>
+      <div class="stat"><span class="stat-num">All-in-One</span><span class="stat-label">Shoots • Frames • Albums • Prints</span></div>
+      <div class="stat"><span class="stat-num">Bandlaguda Jagir</span><span class="stat-label">Studio in Gandhamguda, Hyd</span></div>
     </div>
   </div>
 </section>
 
+<!-- Studio Core Values from Flyer 1 -->
+<div class="container">
+  <div class="value-badges-bar">
+    <div class="value-badge-item">
+      <span class="value-badge-icon">💎</span>
+      <div class="value-badge-title">High Quality Prints</div>
+      <small style="color:var(--muted);">Ultra HD, rich colors, archival paper</small>
+    </div>
+    <div class="value-badge-item">
+      <span class="value-badge-icon">⚡</span>
+      <div class="value-badge-title">Quick Service</div>
+      <small style="color:var(--muted);">Prompt delivery with patient shoots</small>
+    </div>
+    <div class="value-badge-item">
+      <span class="value-badge-icon">🏷️</span>
+      <div class="value-badge-title">Affordable Pricing</div>
+      <small style="color:var(--muted);">Custom packages tailored to budget</small>
+    </div>
+    <div class="value-badge-item">
+      <span class="value-badge-icon">❤️</span>
+      <div class="value-badge-title">Customer Satisfaction</div>
+      <small style="color:var(--muted);">5-star local family trusted studio</small>
+    </div>
+  </div>
+</div>
+
+<!-- All Services Section (Matching Flyer 1, 2, 3, 4) -->
 <section id="services" class="services">
   <div class="container">
     <div class="section-header">
       <h2 class="section-title">Our Services</h2>
-      <p class="section-sub">Everything for your celebration, under one roof.</p>
+      <p class="section-sub">Comprehensive photography, cinematic videography, custom printing &amp; frames as featured in our studio catalog.</p>
     </div>
+
     <div class="card-grid services-grid">
-      <article class="card service-card">
-        <img src="https://lh3.googleusercontent.com/zxrFBRD0Av8qIrXy_VMjfoLlQ5z_Pko1TeIy9FI_qdhxZ8atqKiSxc95llu9fUbeh5rUafrRQvE6MLh3" alt="Wedding and event photography">
+      <!-- 1. Wedding Photography -->
+      <article class="card service-card" data-service="wedding">
+        <img src="assets/gallery/wedding_couple_hero.jpg" alt="Wedding Photography">
         <div class="card-content">
-          <h3>Wedding &amp; Event Photography</h3>
-          <p>Natural, elegant coverage of weddings, engagements, birthdays, baby showers, housewarmings and family celebrations. Gentle direction, real moments.</p>
-          <a class="card-link" href="https://wa.me/919059889054?text=Hi%2C%20I%20want%20a%20quote%20for%20wedding%2Fevent%20photography." target="_blank" rel="noopener">Get a Quote →</a>
-        </div>
-      </article>
-      <article class="card service-card">
-        <img src="https://lh3.googleusercontent.com/8cAEz_KvZHyWlzG6O0PB0m812NfZUZXxajAZfoGLNJ0X5zDKIYpgRsyBLRbGlB2OCVxRMRBRitcH6dMf" alt="Custom photo album">
-        <div class="card-content">
-          <h3>Premium Photo Albums</h3>
-          <p>Custom albums with clear prints and elegant layouts made to be opened, shared and treasured for years.</p>
-          <a class="card-link" href="https://wa.me/919059889054?text=Hi%2C%20I%20would%20like%20to%20order%20a%20custom%20photo%20album." target="_blank" rel="noopener">Design My Album →</a>
-        </div>
-      </article>
-      <article class="card service-card">
-        <img src="https://lh3.googleusercontent.com/bttF2a25Nk0QbbCeEaw4O1sR1ZErcigpWHA8xyj4wUx8ReqiP_FgqaXIWdv5xJJ1HDqtlpcIK_Dphhbp" alt="Photo frames and printing">
-        <div class="card-content">
-          <h3>Frames &amp; HD Printing</h3>
-          <p>High-definition prints and custom frames in classic wood and modern metal — for your home, or a gift someone will keep forever.</p>
-          <a class="card-link" href="https://wa.me/919059889054?text=Hi%2C%20I%20would%20like%20photo%20printing%2Fframing." target="_blank" rel="noopener">Print &amp; Frame →</a>
+          <h3>Wedding Photography</h3>
+          <p><strong>Tradition Meets Emotion</strong> — Candid moments, cinematic 4K videos, traditional ceremony coverage, and luxury flush-mount albums that preserve every sacred ritual.</p>
+          <a class="card-link" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20would%20like%20a%20quote%20for%20Wedding%20Photography." target="_blank" rel="noopener">Book Wedding Shoot →</a>
         </div>
       </article>
 
-      <article class="card service-card">
-        <img src="https://lh3.googleusercontent.com/mMz6meI-y0QmrtKjGdezlKNh50BoMKHdDXxTMLsaApVrjBL4DMHGjaeAV4RgM71DCd0vtMIl1P27ncBP" alt="Event management">
+      <!-- 2. Pre-Wedding & Post-Wedding Shoots -->
+      <article class="card service-card" data-service="prewedding">
+        <img src="assets/gallery/prewedding_red_gown_sunset.jpg" alt="Pre-Wedding and Post-Wedding Shoots">
+        <div class="card-content">
+          <h3>Pre &amp; Post-Wedding Shoots</h3>
+          <p><strong>A Story Before Forever</strong> — Scenic destinations, royal heritage backdrops, sunset romantic frames, drone aerials, and cinematic couple films.</p>
+          <a class="card-link" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20to%20plan%20a%20Pre-Wedding%20or%20Post-Wedding%20shoot." target="_blank" rel="noopener">Plan Couple Shoot →</a>
+        </div>
+      </article>
+
+      <!-- 3. Maternity Shoot -->
+      <article class="card service-card" data-service="maternity">
+        <img src="assets/gallery/maternity_green_gown.jpg" alt="Maternity Shoot">
+        <div class="card-content">
+          <h3>Maternity Shoot</h3>
+          <p><strong>A New Beginning</strong> — Celebrating the glow of motherhood with elegant indoor studio setups, outdoor garden sessions, and caring, comfortable poses.</p>
+          <a class="card-link" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20to%20enquire%20about%20Maternity%20Shoot%20packages." target="_blank" rel="noopener">Book Maternity Shoot →</a>
+        </div>
+      </article>
+
+      <!-- 4. Newborn & Baby Shoot -->
+      <article class="card service-card" data-service="newborn">
+        <img src="assets/gallery/baby_newborn_sleeping.jpg" alt="Newborn and Baby Shoot">
+        <div class="card-content">
+          <h3>Newborn &amp; Baby Shoot</h3>
+          <p><strong>Tiny Moments, Big Memories</strong> — Gentle, sanitized, and warm environment with adorable props, Krishna costumes, and patient sessions baby loves.</p>
+          <a class="card-link" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20to%20book%20a%20Newborn%2FBaby%20shoot." target="_blank" rel="noopener">Book Baby Shoot →</a>
+        </div>
+      </article>
+
+      <!-- 5. Family Portraits -->
+      <article class="card service-card" data-service="family">
+        <img src="assets/gallery/framed_wall_family.jpg" alt="Family Portraits">
+        <div class="card-content">
+          <h3>Family Portraits</h3>
+          <p><strong>Together Forever</strong> — Multi-generational family portraits capturing genuine warmth, laughter, and bonds in classic studio lighting or natural outdoor light.</p>
+          <a class="card-link" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20would%20like%20to%20book%20a%20Family%20Portrait%20session." target="_blank" rel="noopener">Book Family Portrait →</a>
+        </div>
+      </article>
+
+      <!-- 6. Birthday & Events -->
+      <article class="card service-card" data-service="events">
+        <img src="assets/gallery/prewedding_fun_dance.jpg" alt="Birthday and Events">
+        <div class="card-content">
+          <h3>Birthday &amp; Events</h3>
+          <p><strong>Celebrate Every Moment</strong> — 1st birthday cake smashes, naming ceremonies, half-saree/dhoti functions, housewarmings, and festive anniversary celebrations.</p>
+          <a class="card-link" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20need%20photography%20for%20a%20Birthday%2FEvent." target="_blank" rel="noopener">Book Event Coverage →</a>
+        </div>
+      </article>
+
+      <!-- 7. Photo Frames & Albums -->
+      <article class="card service-card" data-service="frames">
+        <img src="assets/gallery/album_and_frames_display.jpg" alt="Photo Frames & Albums">
+        <div class="card-content">
+          <h3>Photo Frames &amp; Albums</h3>
+          <p><strong>Your Memories, Beautifully Displayed</strong> — Wooden wall frames, acrylic floating frames, collage frames, canvas wall art, and leatherette albums made to last generations.</p>
+          <a class="card-link" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20to%20order%20Photo%20Frames%20or%20Albums." target="_blank" rel="noopener">Explore Frames &amp; Albums →</a>
+        </div>
+      </article>
+
+      <!-- 8. High Quality HD Photo Prints -->
+      <article class="card service-card" data-service="prints">
+        <img src="assets/gallery/product_prints_stack.jpg" alt="High Quality Prints">
+        <div class="card-content">
+          <h3>High Quality Photo Prints</h3>
+          <p><strong>Print Your Happiness</strong> — Premium photo printing in all sizes (4x6, 5x7, 8x10, 12x18, up to jumbo poster sizes) with vibrant color fidelity and smudge-proof lamination.</p>
+          <a class="card-link" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20need%20Photo%20Printing%20services." target="_blank" rel="noopener">Order HD Prints →</a>
+        </div>
+      </article>
+
+      <!-- 9. Personalized Gifts -->
+      <article class="card service-card" data-service="gifts">
+        <img src="assets/gallery/product_custom_gifts.jpg" alt="Personalized Photo Gifts">
+        <div class="card-content">
+          <h3>Personalized Photo Gifts</h3>
+          <p><strong>Turn Moments Into Gifts</strong> — Custom photo coffee mugs, photo cushions, personalized crystal blocks, desk frames, and acrylic tabletop keepsakes.</p>
+          <a class="card-link" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20personalized%20photo%20gifts%20(mugs%2C%20cushions%2C%20blocks)." target="_blank" rel="noopener">Custom Gift Enquiry →</a>
+        </div>
+      </article>
+
+      <!-- 10. Passport Photos -->
+      <article class="card service-card" data-service="passport">
+        <img src="assets/gallery/baby_krishna_costume.jpg" alt="Passport Photos">
+        <div class="card-content">
+          <h3>Passport &amp; Visa Photos</h3>
+          <p><strong>Quick &amp; Professional</strong> — Instant studio passport photos, visa-compliant photos (US, UK, Schengen, Canada), ID card prints, and baby passport specialists.</p>
+          <a class="card-link" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20need%20Passport%2FVisa%20photos." target="_blank" rel="noopener">Get Passport Photos →</a>
+        </div>
+      </article>
+
+      <!-- 11. Event Management -->
+      <article class="card service-card" data-service="management">
+        <img src="https://lh3.googleusercontent.com/mMz6meI-y0QmrtKjGdezlKNh50BoMKHdDXxTMLsaApVrjBL4DMHGjaeAV4RgM71DCd0vtMIl1P27ncBP" alt="Event Management">
         <div class="card-content">
           <h3>Event Management</h3>
-          <p>Planning support along with photography, so your event flows smoothly and you can be a guest at your own celebration.</p>
-          <a class="card-link" href="https://wa.me/919059889054?text=Hi%2C%20I%20need%20event%20management%20with%20photography." target="_blank" rel="noopener">Discuss Your Event →</a>
+          <p><strong>Seamless Celebrations</strong> — Full planning and timeline coordination so your ceremonies run smoothly without stress, letting you enjoy being the host.</p>
+          <a class="card-link" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20to%20discuss%20Event%20Management%20with%20photography." target="_blank" rel="noopener">Discuss Event Planning →</a>
+        </div>
+      </article>
+
+      <!-- 12. Drone & Cinematic Video -->
+      <article class="card service-card" data-service="drone">
+        <img src="assets/gallery/prewedding_cinematic_silhouette.jpg" alt="Drone and Cinematic Videos">
+        <div class="card-content">
+          <h3>Drone &amp; Cinematic Video</h3>
+          <p><strong>More Than Photos, It's Feelings</strong> — High-definition aerial drone cinematography, teaser reels, 4K wedding films, and emotional highlight edits.</p>
+          <a class="card-link" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20Cinematic%20Drone%20videography." target="_blank" rel="noopener">Book Cinematic Video →</a>
         </div>
       </article>
     </div>
   </div>
 </section>
 
-
-<section id="about" class="about">
-  <div class="container">
-    <div class="about-grid">
-      <div>
-        <h2>Why Families Trust Praanvi</h2>
-        <p>Your celebration happens once. We photograph it like it will be passed down — with patience, gentle direction, and care in every frame. From a baby's first smile to a grand wedding, we treat your moments like our own.</p>
-        <ul>
-          <li>Patient photographers — we take our time with kids and elders</li>
-          <li>One studio for photos, albums, frames and event planning</li>
-          <li>Natural, elegant editing that never looks overdone</li>
-          <li>Open every day, 10 AM – 9 PM, in Gandhamguda</li>
-        </ul>
-      </div>
-      <div>
-        <img src="https://lh3.googleusercontent.com/zxrFBRD0Av8qIrXy_VMjfoLlQ5z_Pko1TeIy9FI_qdhxZ8atqKiSxc95llu9fUbeh5rUafrRQvE6MLh3" alt="Praanvi Photography at work" loading="lazy">
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="gallery" class="gallery">
+<!-- Event-Wise Photos Gallery Widgets with Interactive Filters -->
+<section id="event-galleries" class="gallery">
   <div class="container">
     <div class="section-header">
-      <h2 class="section-title">Our Work</h2>
-      <p class="section-sub">Real photos from our studio — natural light, real smiles, prints that come out beautiful and clear.</p>
+      <h2 class="section-title">Event-Wise Photos &amp; Portfolios</h2>
+      <p class="section-sub">Browse real photography widgets categorized by event type. Click any photo to enlarge in full HD or book the same session via WhatsApp.</p>
     </div>
-    <div class="gallery-grid">
-      <figure class="gallery-item"><img src="https://lh3.googleusercontent.com/mMz6meI-y0QmrtKjGdezlKNh50BoMKHdDXxTMLsaApVrjBL4DMHGjaeAV4RgM71DCd0vtMIl1P27ncBP" alt="Praanvi Photography portfolio" loading="lazy" onclick="openLightbox(this.src)"></figure>
-      <figure class="gallery-item"><img src="https://lh3.googleusercontent.com/zxrFBRD0Av8qIrXy_VMjfoLlQ5z_Pko1TeIy9FI_qdhxZ8atqKiSxc95llu9fUbeh5rUafrRQvE6MLh3" alt="Praanvi Photography portfolio" loading="lazy" onclick="openLightbox(this.src)"></figure>
-      <figure class="gallery-item"><img src="https://lh3.googleusercontent.com/8cAEz_KvZHyWlzG6O0PB0m812NfZUZXxajAZfoGLNJ0X5zDKIYpgRsyBLRbGlB2OCVxRMRBRitcH6dMf" alt="Praanvi Photography portfolio" loading="lazy" onclick="openLightbox(this.src)"></figure>
-      <figure class="gallery-item"><img src="https://lh3.googleusercontent.com/bttF2a25Nk0QbbCeEaw4O1sR1ZErcigpWHA8xyj4wUx8ReqiP_FgqaXIWdv5xJJ1HDqtlpcIK_Dphhbp" alt="Praanvi Photography portfolio" loading="lazy" onclick="openLightbox(this.src)"></figure>
+
+    <!-- Category Filter Tabs -->
+    <div class="gallery-filter-tabs">
+      <button class="tab-btn active" onclick="filterGallery('all')">🌟 All Events</button>
+      <button class="tab-btn" onclick="filterGallery('wedding')">💍 Wedding &amp; Rituals</button>
+      <button class="tab-btn" onclick="filterGallery('prewedding')">🌅 Pre &amp; Post-Wedding</button>
+      <button class="tab-btn" onclick="filterGallery('maternity')">🤰 Maternity</button>
+      <button class="tab-btn" onclick="filterGallery('baby')">👶 Newborn &amp; Baby</button>
+      <button class="tab-btn" onclick="filterGallery('family')">👨‍👩‍👧 Family Portraits</button>
+      <button class="tab-btn" onclick="filterGallery('frames')">🖼️ Frames, Prints &amp; Gifts</button>
+    </div>
+
+    <!-- Event Photos Widgets Grid -->
+    <div class="event-widgets-grid" id="eventGrid">
+
+      <!-- WEDDING CARDS -->
+      <article class="event-widget-card" data-category="wedding">
+        <div class="event-widget-thumb" onclick="openLightbox('assets/gallery/wedding_couple_hero.jpg')">
+          <img src="assets/gallery/wedding_couple_hero.jpg" alt="Wedding Couple Portrait" loading="lazy">
+          <span class="event-widget-tag">Wedding</span>
+          <span class="event-widget-zoom">🔍</span>
+        </div>
+        <div class="event-widget-body">
+          <h4>Couple Timeless Portrait</h4>
+          <p>Traditional bridal elegance and groom attire captured in natural golden light.</p>
+          <div class="event-widget-action">
+            <span>Tradition Meets Emotion</span>
+            <a class="event-widget-wa-btn" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20loved%20the%20Wedding%20Couple%20Portrait.%20Let%27s%20talk%20about%20booking." target="_blank" rel="noopener">💬 Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="event-widget-card" data-category="wedding">
+        <div class="event-widget-thumb" onclick="openLightbox('assets/gallery/wedding_rituals_hands.jpg')">
+          <img src="assets/gallery/wedding_rituals_hands.jpg" alt="Wedding Rituals & Sacred Hands" loading="lazy">
+          <span class="event-widget-tag">Wedding Rituals</span>
+          <span class="event-widget-zoom">🔍</span>
+        </div>
+        <div class="event-widget-body">
+          <h4>Sacred Wedding Rituals</h4>
+          <p>Detail shots of mangalsutra, floral garlands, mehndi hands, and sacred vows.</p>
+          <div class="event-widget-action">
+            <span>Every Ritual Remembered</span>
+            <a class="event-widget-wa-btn" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20wedding%20ritual%20coverage." target="_blank" rel="noopener">💬 Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="event-widget-card" data-category="wedding">
+        <div class="event-widget-thumb" onclick="openLightbox('assets/gallery/wedding_mandap_moments.jpg')">
+          <img src="assets/gallery/wedding_mandap_moments.jpg" alt="Wedding Mandap Moments" loading="lazy">
+          <span class="event-widget-tag">Wedding Mandap</span>
+          <span class="event-widget-zoom">🔍</span>
+        </div>
+        <div class="event-widget-body">
+          <h4>Mandap Candid Smiles</h4>
+          <p>Unscripted joyous glances between the bride and groom during holy muhurtham.</p>
+          <div class="event-widget-action">
+            <span>Candid Moments</span>
+            <a class="event-widget-wa-btn" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20candid%20wedding%20photography." target="_blank" rel="noopener">💬 Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="event-widget-card" data-category="wedding">
+        <div class="event-widget-thumb" onclick="openLightbox('assets/gallery/wedding_romantic_embrace.jpg')">
+          <img src="assets/gallery/wedding_romantic_embrace.jpg" alt="Wedding Couple Romantic Embrace" loading="lazy">
+          <span class="event-widget-tag">Wedding Forever</span>
+          <span class="event-widget-zoom">🔍</span>
+        </div>
+        <div class="event-widget-body">
+          <h4>Forehead Touch &amp; Forever</h4>
+          <p>Intimate post-ceremony portrait capturing pure emotion and togetherness.</p>
+          <div class="event-widget-action">
+            <span>Beautiful Beginnings</span>
+            <a class="event-widget-wa-btn" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20love%20the%20romantic%20wedding%20photos." target="_blank" rel="noopener">💬 Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="event-widget-card" data-category="wedding">
+        <div class="event-widget-thumb" onclick="openLightbox('assets/gallery/wedding_traditional_portrait.jpg')">
+          <img src="assets/gallery/wedding_traditional_portrait.jpg" alt="Traditional Wedding Portrait" loading="lazy">
+          <span class="event-widget-tag">Wedding Portrait</span>
+          <span class="event-widget-zoom">🔍</span>
+        </div>
+        <div class="event-widget-body">
+          <h4>Classical Telugu Wedding</h4>
+          <p>Pelli kuthuru, pelli koduku traditional rituals and attire captured with authenticity.</p>
+          <div class="event-widget-action">
+            <span>Tradition &amp; Heritage</span>
+            <a class="event-widget-wa-btn" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20traditional%20wedding%20coverage." target="_blank" rel="noopener">💬 Book</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- PRE & POST WEDDING CARDS -->
+      <article class="event-widget-card" data-category="prewedding">
+        <div class="event-widget-thumb" onclick="openLightbox('assets/gallery/prewedding_red_gown_sunset.jpg')">
+          <img src="assets/gallery/prewedding_red_gown_sunset.jpg" alt="Pre-Wedding Red Gown Sunset" loading="lazy">
+          <span class="event-widget-tag">Pre-Wedding</span>
+          <span class="event-widget-zoom">🔍</span>
+        </div>
+        <div class="event-widget-body">
+          <h4>Sunset Red Gown Romance</h4>
+          <p>Dramatic flowing crimson gown against temple pillars at golden sunset hour.</p>
+          <div class="event-widget-action">
+            <span>Before Forever</span>
+            <a class="event-widget-wa-btn" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20to%20plan%20a%20Sunset%20Pre-Wedding%20shoot." target="_blank" rel="noopener">💬 Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="event-widget-card" data-category="prewedding">
+        <div class="event-widget-thumb" onclick="openLightbox('assets/gallery/postwedding_royal_palace.jpg')">
+          <img src="assets/gallery/postwedding_royal_palace.jpg" alt="Post-Wedding Royal Palace" loading="lazy">
+          <span class="event-widget-tag">Post-Wedding</span>
+          <span class="event-widget-zoom">🔍</span>
+        </div>
+        <div class="event-widget-body">
+          <h4>Royal Palace Post-Wedding</h4>
+          <p>Regal off-white sherwani &amp; lehenga against majestic heritage palace architecture.</p>
+          <div class="event-widget-action">
+            <span>After The Vows</span>
+            <a class="event-widget-wa-btn" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20a%20Palace%20Post-Wedding%20shoot." target="_blank" rel="noopener">💬 Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="event-widget-card" data-category="prewedding">
+        <div class="event-widget-thumb" onclick="openLightbox('assets/gallery/prewedding_lake_mountain.jpg')">
+          <img src="assets/gallery/prewedding_lake_mountain.jpg" alt="Scenic Lakeside Shoot" loading="lazy">
+          <span class="event-widget-tag">Pre-Wedding</span>
+          <span class="event-widget-zoom">🔍</span>
+        </div>
+        <div class="event-widget-body">
+          <h4>Scenic Lake &amp; Hills</h4>
+          <p>Picturesque lakeside embrace with misty hill ranges in background.</p>
+          <div class="event-widget-action">
+            <span>Scenic Locations</span>
+            <a class="event-widget-wa-btn" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20outdoor%20lakeside%20couple%20shoot." target="_blank" rel="noopener">💬 Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="event-widget-card" data-category="prewedding">
+        <div class="event-widget-thumb" onclick="openLightbox('assets/gallery/prewedding_cinematic_silhouette.jpg')">
+          <img src="assets/gallery/prewedding_cinematic_silhouette.jpg" alt="Golden Hour Silhouette" loading="lazy">
+          <span class="event-widget-tag">Cinematic</span>
+          <span class="event-widget-zoom">🔍</span>
+        </div>
+        <div class="event-widget-body">
+          <h4>Golden Hour Silhouette</h4>
+          <p>Cinematic backlight couple silhouette reflecting across peaceful twilight waters.</p>
+          <div class="event-widget-action">
+            <span>Cinematic Shots</span>
+            <a class="event-widget-wa-btn" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20love%20the%20cinematic%20silhouette%20photos." target="_blank" rel="noopener">💬 Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="event-widget-card" data-category="prewedding">
+        <div class="event-widget-thumb" onclick="openLightbox('assets/gallery/prewedding_fun_dance.jpg')">
+          <img src="assets/gallery/prewedding_fun_dance.jpg" alt="Fun Dance Moments" loading="lazy">
+          <span class="event-widget-tag">Fun Moments</span>
+          <span class="event-widget-zoom">🔍</span>
+        </div>
+        <div class="event-widget-body">
+          <h4>Joyful Laughs &amp; Twirls</h4>
+          <p>Playful, dynamic moments full of joy, twirls, and authentic couple chemistry.</p>
+          <div class="event-widget-action">
+            <span>Love Laugh Shoot</span>
+            <a class="event-widget-wa-btn" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20fun%20couple%20photos." target="_blank" rel="noopener">💬 Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="event-widget-card" data-category="prewedding">
+        <div class="event-widget-thumb" onclick="openLightbox('assets/gallery/prewedding_umbrella_silhouette.jpg')">
+          <img src="assets/gallery/prewedding_umbrella_silhouette.jpg" alt="Romantic Umbrella Sunset" loading="lazy">
+          <span class="event-widget-tag">Romantic</span>
+          <span class="event-widget-zoom">🔍</span>
+        </div>
+        <div class="event-widget-body">
+          <h4>Sunset Umbrella Silhouette</h4>
+          <p>Dreamy silhouette under umbrella as the sun dips below Hyderabad's horizon.</p>
+          <div class="event-widget-action">
+            <span>Romantic Frames</span>
+            <a class="event-widget-wa-btn" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20umbrella%20sunset%20couple%20shoot." target="_blank" rel="noopener">💬 Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="event-widget-card" data-category="prewedding">
+        <div class="event-widget-thumb" onclick="openLightbox('assets/gallery/postwedding_palace_night.jpg')">
+          <img src="assets/gallery/postwedding_palace_night.jpg" alt="Night Palace Illumination" loading="lazy">
+          <span class="event-widget-tag">Post-Wedding</span>
+          <span class="event-widget-zoom">🔍</span>
+        </div>
+        <div class="event-widget-body">
+          <h4>Heritage Palace Lights</h4>
+          <p>Illuminated royal palace evening photography that creates a fairy-tale ambience.</p>
+          <div class="event-widget-action">
+            <span>Timeless Together</span>
+            <a class="event-widget-wa-btn" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20evening%20palace%20shoot." target="_blank" rel="noopener">💬 Book</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- MATERNITY CARDS -->
+      <article class="event-widget-card" data-category="maternity">
+        <div class="event-widget-thumb" onclick="openLightbox('assets/gallery/maternity_green_gown.jpg')">
+          <img src="assets/gallery/maternity_green_gown.jpg" alt="Maternity Shoot in Emerald Gown" loading="lazy">
+          <span class="event-widget-tag">Maternity</span>
+          <span class="event-widget-zoom">🔍</span>
+        </div>
+        <div class="event-widget-body">
+          <h4>Emerald Gown Maternity</h4>
+          <p>Graceful expectant mother posing in natural forest light with deep serenity.</p>
+          <div class="event-widget-action">
+            <span>A New Beginning</span>
+            <a class="event-widget-wa-btn" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20to%20book%20a%20Maternity%20photo%20shoot." target="_blank" rel="noopener">💬 Book</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- BABY & NEWBORN CARDS -->
+      <article class="event-widget-card" data-category="baby">
+        <div class="event-widget-thumb" onclick="openLightbox('assets/gallery/baby_newborn_sleeping.jpg')">
+          <img src="assets/gallery/baby_newborn_sleeping.jpg" alt="Sleeping Newborn with Floral Crown" loading="lazy">
+          <span class="event-widget-tag">Newborn</span>
+          <span class="event-widget-zoom">🔍</span>
+        </div>
+        <div class="event-widget-body">
+          <h4>Sleeping Angel Newborn</h4>
+          <p>Peacefully sleeping newborn in soft lavender wrap with delicate floral headband.</p>
+          <div class="event-widget-action">
+            <span>Tiny Moments</span>
+            <a class="event-widget-wa-btn" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20to%20book%20a%20Newborn%20shoot." target="_blank" rel="noopener">💬 Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="event-widget-card" data-category="baby">
+        <div class="event-widget-thumb" onclick="openLightbox('assets/gallery/baby_girl_smile.jpg')">
+          <img src="assets/gallery/baby_girl_smile.jpg" alt="Baby Girl Smile in Flower Meadow" loading="lazy">
+          <span class="event-widget-tag">Baby Milestone</span>
+          <span class="event-widget-zoom">🔍</span>
+        </div>
+        <div class="event-widget-body">
+          <h4>Sweet Toddler Milestones</h4>
+          <p>Innocent giggles and big sparkly eyes in outdoor lavender field setting.</p>
+          <div class="event-widget-action">
+            <span>Big Memories</span>
+            <a class="event-widget-wa-btn" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20to%20book%20Baby%20Milestone%20photos." target="_blank" rel="noopener">💬 Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="event-widget-card" data-category="baby">
+        <div class="event-widget-thumb" onclick="openLightbox('assets/gallery/baby_krishna_costume.jpg')">
+          <img src="assets/gallery/baby_krishna_costume.jpg" alt="Baby Krishna Costume" loading="lazy">
+          <span class="event-widget-tag">Festive Costume</span>
+          <span class="event-widget-zoom">🔍</span>
+        </div>
+        <div class="event-widget-body">
+          <h4>Little Krishna Costume Shoot</h4>
+          <p>Adorable Janmashtami Bal Krishna theme with traditional crown, flute, and pearls.</p>
+          <div class="event-widget-action">
+            <span>Festive Theme</span>
+            <a class="event-widget-wa-btn" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20a%20Baby%20Krishna%20costume%20shoot." target="_blank" rel="noopener">💬 Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="event-widget-card" data-category="baby">
+        <div class="event-widget-thumb" onclick="openLightbox('assets/gallery/framed_baby_portrait.jpg')">
+          <img src="assets/gallery/framed_baby_portrait.jpg" alt="Framed Baby Portrait" loading="lazy">
+          <span class="event-widget-tag">Baby Wall Frame</span>
+          <span class="event-widget-zoom">🔍</span>
+        </div>
+        <div class="event-widget-body">
+          <h4>Table &amp; Wall Baby Frame</h4>
+          <p>Classic solid wood photo frame holding high-definition child portrait.</p>
+          <div class="event-widget-action">
+            <span>Little Moments Big Happiness</span>
+            <a class="event-widget-wa-btn" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20to%20frame%20my%20baby%27s%20photo." target="_blank" rel="noopener">💬 Book</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- FAMILY PORTRAITS CARDS -->
+      <article class="event-widget-card" data-category="family">
+        <div class="event-widget-thumb" onclick="openLightbox('assets/gallery/framed_wall_family.jpg')">
+          <img src="assets/gallery/framed_wall_family.jpg" alt="Family Portrait Frame" loading="lazy">
+          <span class="event-widget-tag">Family Portrait</span>
+          <span class="event-widget-zoom">🔍</span>
+        </div>
+        <div class="event-widget-body">
+          <h4>Family of Three Heritage Frame</h4>
+          <p>Heartwarming family portrait of parents and child in festive ethnic attire.</p>
+          <div class="event-widget-action">
+            <span>Together Forever</span>
+            <a class="event-widget-wa-btn" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20a%20Family%20Portrait%20session." target="_blank" rel="noopener">💬 Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="event-widget-card" data-category="family">
+        <div class="event-widget-thumb" onclick="openLightbox('assets/gallery/product_collage_frame.jpg')">
+          <img src="assets/gallery/product_collage_frame.jpg" alt="Family Forever Collage Frame" loading="lazy">
+          <span class="event-widget-tag">Collage Frame</span>
+          <span class="event-widget-zoom">🔍</span>
+        </div>
+        <div class="event-widget-body">
+          <h4>Family Forever Multi-Collage</h4>
+          <p>Multi-window gallery frame combining all precious family memories into one piece.</p>
+          <div class="event-widget-action">
+            <span>Wall Collage Art</span>
+            <a class="event-widget-wa-btn" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20a%20Family%20Collage%20frame." target="_blank" rel="noopener">💬 Book</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- FRAMES, PRINTS & GIFTS CARDS -->
+      <article class="event-widget-card" data-category="frames">
+        <div class="event-widget-thumb" onclick="openLightbox('assets/gallery/album_and_frames_display.jpg')">
+          <img src="assets/gallery/album_and_frames_display.jpg" alt="Memories Forever Premium Album" loading="lazy">
+          <span class="event-widget-tag">Albums &amp; Frames</span>
+          <span class="event-widget-zoom">🔍</span>
+        </div>
+        <div class="event-widget-body">
+          <h4>Memories Forever Flush Album</h4>
+          <p>Hand-bound luxury photo album with crystal acrylic cover and lay-flat panoramic pages.</p>
+          <div class="event-widget-action">
+            <span>Premium Albums</span>
+            <a class="event-widget-wa-btn" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20to%20order%20a%20custom%20photo%20album." target="_blank" rel="noopener">💬 Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="event-widget-card" data-category="frames">
+        <div class="event-widget-thumb" onclick="openLightbox('assets/gallery/product_acrylic_block.jpg')">
+          <img src="assets/gallery/product_acrylic_block.jpg" alt="Acrylic Photo Block" loading="lazy">
+          <span class="event-widget-tag">Acrylic Keepsake</span>
+          <span class="event-widget-zoom">🔍</span>
+        </div>
+        <div class="event-widget-body">
+          <h4>Acrylic Tabletop Block</h4>
+          <p>Ultra-clear freestanding acrylic glass block with sunset couple print.</p>
+          <div class="event-widget-action">
+            <span>Love Always</span>
+            <a class="event-widget-wa-btn" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20to%20order%20an%20Acrylic%20photo%20block." target="_blank" rel="noopener">💬 Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="event-widget-card" data-category="frames">
+        <div class="event-widget-thumb" onclick="openLightbox('assets/gallery/product_canvas_print.jpg')">
+          <img src="assets/gallery/product_canvas_print.jpg" alt="Canvas Wall Art" loading="lazy">
+          <span class="event-widget-tag">Canvas Prints</span>
+          <span class="event-widget-zoom">🔍</span>
+        </div>
+        <div class="event-widget-body">
+          <h4>Gallery Wrapped Canvas</h4>
+          <p>Museum-quality stretched canvas with vivid colors and protective matte varnish.</p>
+          <div class="event-widget-action">
+            <span>Vibrant Colours</span>
+            <a class="event-widget-wa-btn" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20Canvas%20Printing%20for%20my%20wall." target="_blank" rel="noopener">💬 Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="event-widget-card" data-category="frames">
+        <div class="event-widget-thumb" onclick="openLightbox('assets/gallery/product_custom_gifts.jpg')">
+          <img src="assets/gallery/product_custom_gifts.jpg" alt="Personalized Gifts" loading="lazy">
+          <span class="event-widget-tag">Photo Gifts</span>
+          <span class="event-widget-zoom">🔍</span>
+        </div>
+        <div class="event-widget-body">
+          <h4>Custom Mugs &amp; Cushions</h4>
+          <p>Glossy ceramic photo mugs and soft satin personalized cushions for gifting.</p>
+          <div class="event-widget-action">
+            <span>Perfect for Gifts</span>
+            <a class="event-widget-wa-btn" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20personalized%20mugs%20or%20cushions." target="_blank" rel="noopener">💬 Book</a>
+          </div>
+        </div>
+      </article>
+
     </div>
   </div>
-  <div id="lightbox" class="lightbox" onclick="closeLightbox()"><img id="lightbox-img" alt="Enlarged photo" src="" class="lightbox-img"></div>
 </section>
 
+<!-- Official Studio Flyers & Catalogs Section -->
+<section id="flyers" class="container" style="padding-top:40px;">
+  <div class="flyer-showcase">
+    <h3>Official Studio Flyers &amp; Catalogs</h3>
+    <p>View our printed flyers and service brochures. Click any flyer to zoom in and read full service details.</p>
+    <div class="flyer-grid">
+      <div class="flyer-card" onclick="openLightbox('assets/flyer_1.webp')">
+        <img src="assets/flyer_1.webp" alt="Praanvi Photography Complete Studio Services Flyer">
+        <div class="flyer-card-info">
+          <h4>Complete Studio Overview</h4>
+          <span>Flyer 1 • All 8 Key Services &amp; Framing</span>
+        </div>
+      </div>
+      <div class="flyer-card" onclick="openLightbox('assets/flyer_2.webp')">
+        <img src="assets/flyer_2.webp" alt="Wedding Photography Special Flyer">
+        <div class="flyer-card-info">
+          <h4>Wedding Photography Special</h4>
+          <span>Flyer 2 • Candid, Cinematic &amp; Rituals</span>
+        </div>
+      </div>
+      <div class="flyer-card" onclick="openLightbox('assets/flyer_3.webp')">
+        <img src="assets/flyer_3.webp" alt="High Quality Prints & Frames Flyer">
+        <div class="flyer-card-info">
+          <h4>Prints, Frames &amp; Gifts</h4>
+          <span>Flyer 3 • Wall &amp; Table Frames &amp; Canvas</span>
+        </div>
+      </div>
+      <div class="flyer-card" onclick="openLightbox('assets/flyer_4.webp')">
+        <img src="assets/flyer_4.webp" alt="Pre & Post Wedding Shoots Flyer">
+        <div class="flyer-card-info">
+          <h4>Pre &amp; Post-Wedding Shoots</h4>
+          <span>Flyer 4 • Scenic, Drone &amp; Couple Shoots</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Booking Section -->
+<section id="booking" class="booking">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Book Your Session</h2>
+      <p class="section-sub">Tell us about your event and our team will get in touch with availability and packages.</p>
+    </div>
+
+    <div class="booking-grid">
+      <div class="booking-form">
+        <form id="leadForm" action="https://formspree.io/f/mljnbenq" method="POST">
+          <input type="hidden" name="_subject" value="New Booking Inquiry from Praanvi Photography Website">
+          <input type="hidden" name="_captcha" value="false">
+
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" required placeholder="Your full name">
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" name="phone" required placeholder="9059889054">
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com">
+          </div>
+
+          <div class="form-group">
+            <label for="service">Service Interested In *</label>
+            <select id="service" name="service" required>
+              <option value="">Select a service</option>
+              <option value="wedding">Wedding Photography</option>
+              <option value="prewedding">Pre-Wedding / Post-Wedding Shoot</option>
+              <option value="maternity">Maternity Shoot</option>
+              <option value="newborn">Newborn &amp; Baby Shoot</option>
+              <option value="family">Family Portraits</option>
+              <option value="birthday_events">Birthday &amp; Family Events</option>
+              <option value="frames_albums">Photo Frames &amp; Custom Albums</option>
+              <option value="prints">High Quality HD Photo Prints</option>
+              <option value="gifts">Personalized Gifts (Mugs, Cushions, etc.)</option>
+              <option value="passport">Passport / Visa Photos</option>
+              <option value="event_management">Event Management</option>
+              <option value="other">Other Inquiry</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="event_date">Event / Shoot Date</label>
+            <input type="date" id="event_date" name="event_date">
+          </div>
+
+          <div class="form-group">
+            <label for="message">Event Location &amp; Details</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us about the occasion, venue, or specific requirements..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-large" style="width:100%;">Submit Booking Request</button>
+        </form>
+
+        <div class="quick-contact">
+          <p class="text-center">Prefer instant chat? Connect on WhatsApp:</p>
+          <div style="display:flex; gap:12px; justify-content:center; margin-top:12px;">
+            <a class="btn btn-secondary" style="background:#25D366; color:#fff; border:none;" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20to%20book%20a%20shoot%20for%20my%20event." target="_blank" rel="noopener">WhatsApp Us Now</a>
+            <a class="btn btn-outline" href="tel:+919059889054">Call 9059889054</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="booking-info">
+        <div class="info-item">
+          <strong>📍 Studio Address</strong>
+          <p>Praanvi Photography<br>127/3, Sai Balaji Nagar, 3rd Street,<br>Himagiri Nagar Road, Gandhamguda,<br><strong>Bandlaguda Jagir, Hyderabad, Telangana 500091</strong></p>
+          <a class="map-link" href="https://maps.google.com/maps?q=127%2F3%2CSai+Balaji+Nagar%2C+3rd+Street%2CHimagiri+Nagar+Road%2CGandhamguda%2CHyderabad%2CTelangana+500091" target="_blank" rel="noopener">Get Directions on Google Maps →</a>
+        </div>
+
+        <div class="info-item">
+          <strong>🕙 Studio Working Hours</strong>
+          <p>Monday – Sunday: <strong>10:00 AM – 9:00 PM</strong><br>Open all 7 days for studio shoots &amp; frame orders</p>
+        </div>
+
+        <div class="info-item">
+          <strong>📱 Call &amp; WhatsApp</strong>
+          <p>Phone: <strong>+91 9059889054</strong></p>
+        </div>
+
+        <div class="info-item">
+          <strong>📸 Follow Us On Social Media</strong>
+          <p style="margin-top:6px;">Instagram • Facebook • YouTube<br><strong style="color:var(--gold);">@ PRAANVI PHOTOGRAPHY</strong></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Google Reviews Section -->
 <section id="reviews" class="reviews">
   <div class="container">
     <div class="section-header center">
       <h2 class="section-title">Google Reviews</h2>
-      <p class="section-sub">★★★★★ 5.0 — Loved by local families</p>
+      <p class="section-sub">★★★★★ 5.0 — Trusted by families in Bandlaguda Jagir &amp; Hyderabad</p>
     </div>
     <div class="card-grid reviews-grid">
       <blockquote class="card review-card">
         <img class="avatar" src="https://lh3.googleusercontent.com/a-/ALV-UjWFgULWuaTr9nYnP6-BSBxytM6PUZM5Qvr5ZAUaivIsNc88iKvW" alt="Prashanth Reddy">
         <p>“Excellent photographer and outstanding event management! The photos and videos were captured beautifully.”</p>
         <cite class="review-author">— Prashanth Reddy</cite>
+        <div style="color:var(--gold); margin-top:8px;">★★★★★ 5.0 Rating</div>
       </blockquote>
       <blockquote class="card review-card">
         <img class="avatar" src="https://lh3.googleusercontent.com/a/ACg8ocKDVRgJxAA3gcJ3khagxHWJjUUBNbrMPwcQdIxC6fVjK6JsaQ" alt="Rajee Guddeti">
         <p>“Patience throughout the entire shoot. Every photo looks natural, elegant, and perfectly enhanced.”</p>
         <cite class="review-author">— Rajee Guddeti</cite>
+        <div style="color:var(--gold); margin-top:8px;">★★★★★ 5.0 Rating</div>
       </blockquote>
       <blockquote class="card review-card">
         <img class="avatar" src="https://lh3.googleusercontent.com/a-/ALV-UjWdY-GLovrd5MSWWEFzz1oF3tOlykBoOPlBwvhoaAdjnx7mWAU" alt="Narendar Reddy">
         <p>“The photos they provided were of really good quality, and the prints came out beautiful and clear.”</p>
         <cite class="review-author">— Narendar Reddy</cite>
+        <div style="color:var(--gold); margin-top:8px;">★★★★★ 5.0 Rating</div>
       </blockquote>
     </div>
   </div>
 </section>
 
+<!-- Contact Section -->
 <section id="contact" class="contact">
-  <div class="container contact-grid">
-    <div class="contact-form">
-      <h2>Ready to Book?</h2>
-      <p>Tell us your event date and we’ll check availability right away.</p>
-      <a class="btn btn-primary btn-large" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20to%20book%20for%20my%20event." target="_blank" rel="noopener">💬 WhatsApp 9059889054</a>
-      <a class="btn btn-outline" href="tel:+919059889054">📞 Call Now</a>
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title" style="color:#fff;">Get In Touch</h2>
+      <p class="section-sub" style="color:rgba(255,255,255,.8);">Let's create beautiful memories together for your special occasion.</p>
     </div>
-    <div class="contact-info">
-      <div class="info-item">
-        <strong>📍 Studio Address</strong>
-        <p>127/3, Sai Balaji Nagar, 3rd Street,<br>Himagiri Nagar Road, Gandhamguda,<br>Hyderabad, Telangana 500091</p>
-        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Praanvi+Photography+Gandhamguda+Hyderabad" target="_blank" rel="noopener">Get Directions on Google Maps →</a>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="info-item">
+          <strong>📍 Studio Location</strong>
+          <p>127/3, Sai Balaji Nagar, 3rd Street, Himagiri Nagar Road, Gandhamguda, Bandlaguda Jagir, Hyderabad 500091</p>
+          <a class="map-link" href="https://maps.google.com/maps?q=127%2F3%2CSai+Balaji+Nagar%2C+3rd+Street%2CHimagiri+Nagar+Road%2CGandhamguda%2CHyderabad%2CTelangana+500091" target="_blank" rel="noopener">Open in Google Maps →</a>
+        </div>
+        <div class="info-item">
+          <strong>📞 Phone / WhatsApp</strong>
+          <p>+91 9059889054</p>
+          <p><a href="tel:+919059889054" style="color:var(--gold); font-weight:600;">Click to call now</a></p>
+        </div>
+        <div class="info-item">
+          <strong>🕙 Working Hours</strong>
+          <p>Open 7 Days a Week: 10:00 AM – 9:00 PM</p>
+        </div>
       </div>
-      <div class="info-item">
-        <strong>🕙 Opening Hours</strong>
-        <p>Monday – Sunday<br><strong>10:00 AM – 9:00 PM</strong><br>Open all 7 days</p>
+
+      <div class="contact-form">
+        <h2 style="font-size:1.8rem; margin-bottom:12px;">Ready to Book?</h2>
+        <p>Chat directly with our photographer on WhatsApp or give us a quick call for instant availability &amp; packages.</p>
+        <div style="display:flex; flex-direction:column; gap:14px; max-width:320px;">
+          <a class="btn btn-primary" style="background:#25D366; color:#fff;" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20to%20discuss%20pricing%20and%20packages." target="_blank" rel="noopener">💬 WhatsApp 9059889054</a>
+          <a class="btn btn-secondary" href="tel:+919059889054">📞 Call 9059889054</a>
+          <a class="btn btn-outline" href="#booking">📝 Fill Booking Form</a>
+        </div>
       </div>
     </div>
   </div>
@@ -239,26 +899,73 @@
 
 <footer class="footer">
   <div class="container footer-content">
-    <img class="footer-logo" src="assets/praanvi-rectangular-logo.svg" alt="Praanvi Photography logo">
-    <p class="footer-tagline">Beautiful, natural photos captured with patience in Gandhamguda, Hyderabad.</p>
+    <img class="footer-logo" src="assets/praanvi-rectangular-logo.webp" alt="Praanvi Photography">
+    <p class="footer-tagline">Capturing Your Beautiful Stories • Bandlaguda Jagir, Hyderabad</p>
     <p>© 2026 Praanvi Photography. All rights reserved.</p>
+    <p class="footer-small">Weddings • Pre-Wedding • Maternity • Newborn • Birthdays • Family Portraits • Events • HD Prints • Frames • Albums • Gifts</p>
   </div>
 </footer>
 
+<!-- Mobile Bottom Sticky Bar -->
 <div class="mobile-fab">
   <a href="tel:+919059889054">📞 Call</a>
-  <a class="wa" href="https://wa.me/919059889054?text=Hi%2C%20I%20would%20like%20to%20enquire." target="_blank" rel="noopener">💬 WhatsApp</a>
+  <a class="wa" href="https://wa.me/919059889054?text=Hi%20Praanvi%20Photography%2C%20I%20want%20to%20enquire%20about%20a%20shoot." target="_blank" rel="noopener">💬 WhatsApp</a>
+</div>
+
+<!-- Lightbox Modal -->
+<div id="lightbox" class="lightbox" onclick="closeLightbox()">
+  <img id="lightbox-img" alt="Enlarged photography photo" src="" class="lightbox-img">
 </div>
 
 <script>
+// Mobile menu toggle
+document.querySelector('.nav-toggle')?.addEventListener('click', function() {
+  document.querySelector('.nav-links')?.classList.toggle('active');
+});
+
+// Lightbox
 function openLightbox(src){
   const lb = document.getElementById('lightbox');
   document.getElementById('lightbox-img').src = src;
   lb.classList.add('open');
+  if (typeof gtag === 'function') {
+    gtag('event', 'gallery_view', {'event_category': 'engagement', 'event_label': src});
+  }
 }
 function closeLightbox(){
   document.getElementById('lightbox').classList.remove('open');
 }
+
+// Event Gallery Filtering Widget
+function filterGallery(category) {
+  const cards = document.querySelectorAll('.event-widget-card');
+  const buttons = document.querySelectorAll('.tab-btn');
+
+  buttons.forEach(btn => btn.classList.remove('active'));
+  if (event && event.target) {
+    event.target.classList.add('active');
+  }
+
+  cards.forEach(card => {
+    if (category === 'all' || card.getAttribute('data-category') === category) {
+      card.style.display = 'block';
+    } else {
+      card.style.display = 'none';
+    }
+  });
+
+  if (typeof gtag === 'function') {
+    gtag('event', 'gallery_filter', {'event_category': 'engagement', 'event_label': category});
+  }
+}
+
+// Form submission tracking
+document.getElementById('leadForm')?.addEventListener('submit', function() {
+  if (typeof gtag === 'function') {
+    gtag('event', 'lead_submit', {'event_category': 'conversion'});
+  }
+});
 </script>
+
 </body>
 </html>
